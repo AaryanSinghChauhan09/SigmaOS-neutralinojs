@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-neutralinojs"
+version = "0.1.0"
+category = "gui-platform"
+description = "SigmaOS Neutralino.js — lightweight web-based desktop apps"
