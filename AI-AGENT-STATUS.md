@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-neutralinojs
 - **Description:** SigmaOS Neutralino.js — lightweight web-based desktop apps
-- **Implementation:** Rust crate — 2 source file(s), ~387 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~796 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** Fix private_interfaces: parse_json is an internal helper (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
