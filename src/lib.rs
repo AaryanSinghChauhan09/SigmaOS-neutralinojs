@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! NeutralinoJS lightweight desktop runtime library
+
+/// Neutralinojs `neutralino.config.json` parser + security audit.
+pub mod neutralino;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
