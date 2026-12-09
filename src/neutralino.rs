@@ -64,7 +64,7 @@ enum J {
     Obj(BTreeMap<String, J>),
 }
 
-pub fn parse_json(text: &str) -> Option<J> {
+fn parse_json(text: &str) -> Option<J> {
     let b = text.as_bytes();
     let mut p = P { b, i: 0 };
     p.ws();
