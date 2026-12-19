@@ -1,6 +1,6 @@
 ---
 name: sigmaos-neutralinojs-maintenance
-description: Maintain SigmaOS-neutralinojs (system): SigmaOS Neutralino.js — lightweight web-based desktop apps
+description: "Maintain SigmaOS-neutralinojs (system): SigmaOS Neutralino.js — lightweight web-based desktop apps"
 ---
 
 # SigmaOS-neutralinojs Maintenance & Parity Skill
