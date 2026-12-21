@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 3 source file(s), ~796 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-desktop-app-platform`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-desktop-app-platform.
+
 ## CLI
 
 ```
