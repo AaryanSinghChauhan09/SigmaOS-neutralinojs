@@ -4,7 +4,7 @@ SigmaOS Neutralino.js — lightweight web-based desktop apps
 
 ## Overview
 
-`SigmaOS-neutralinojs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-neutralinojs` — SigmaOS Neutralino.js — lightweight web-based desktop apps. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
