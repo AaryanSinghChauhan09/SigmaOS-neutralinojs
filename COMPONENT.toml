@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-neutralinojs"
 version = "0.1.0"
-category = "gui-platform"
+category = "Platform"
 description = "SigmaOS Neutralino.js — lightweight web-based desktop apps"
 language = "rust"
 license = "GPL-3.0-or-later"
