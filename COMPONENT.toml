@@ -11,4 +11,4 @@ date = "2026-12-07"
 note = "Generated scaffold stub; working implementation already exists in SigmaOS-desktop-app-platform."
 
 [maturity]
-status = "Implemented"
+status = "Consolidated"
