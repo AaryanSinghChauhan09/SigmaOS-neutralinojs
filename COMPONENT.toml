@@ -3,6 +3,7 @@ name = "SigmaOS-neutralinojs"
 version = "0.1.0"
 category = "gui-platform"
 description = "SigmaOS Neutralino.js — lightweight web-based desktop apps"
+license = "GPL-3.0-or-later"
 
 [consolidation]
 status = "consolidated"
