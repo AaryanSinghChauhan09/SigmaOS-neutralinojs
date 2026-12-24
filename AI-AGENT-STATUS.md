@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-neutralinojs
-- **Description:** SigmaOS Neutralino.js — lightweight web-based desktop apps
+- **Description:** Neutralino.js — lightweight web-based desktop apps
 - **Implementation:** Rust — 3 source file(s), ~796 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 
